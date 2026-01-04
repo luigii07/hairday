@@ -66,7 +66,7 @@ export default function PageComponents() {
         ))}
       </div>
 
-      <DatePicker date={new Date()} />
+      <DatePicker />
     </div>
   )
 }
